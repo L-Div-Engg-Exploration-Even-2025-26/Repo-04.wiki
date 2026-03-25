@@ -42,3 +42,5 @@
 | **Score (+)**                    |         | 16       | 46       | 0        | 30       | 64       |
 | **Score (-)**                    |         | 26       | 8        | 0        | 9        | 0        |
 | **Total**                        |         | 10       | 38       | 0        | 21       | 64       |
+
+<img width="1026" height="669" alt="image" src="https://github.com/user-attachments/assets/1ff43e38-ff76-4141-8dcf-50ca89c59e57" />
