@@ -44,3 +44,43 @@
 | **Total**                        |         | 10       | 38       | 0        | 21       | 64       |
 
 <img width="1026" height="669" alt="image" src="https://github.com/user-attachments/assets/1ff43e38-ff76-4141-8dcf-50ca89c59e57" />
+
+## Activity 2.2: Subsystem List
+
+| SL. No. | Subsystem                         |
+|---------|----------------------------------|
+| 1       | Detection system                 |
+| 2       | Mobility System                  |
+| 3       | Control and communication system |
+
+---
+
+## Activity 3: Interaction Details
+
+### 🔴 Subsystem 1 Interactions
+
+| Type     | Subsystem 2                                      | Subsystem 3                              |
+|----------|--------------------------------------------------|------------------------------------------|
+| Spatial  | Mounted at front of robot for ground scanning    | Connected to control unit internally     |
+| Data     | Sends detection signals for movement decision    | Transfers sensor data to controller      |
+| Material | Sensor casing fixed to chassis                   | Wired connections (circuits, cables)     |
+
+---
+
+### 🔵 Subsystem 2 Interactions
+
+| Type     | Subsystem 1                          | Subsystem 3                         |
+|----------|--------------------------------------|-------------------------------------|
+| Spatial  | Carries detector across terrain      | Connected with control unit         |
+| Data     | Receives signals to move             | Gets commands from controller       |
+| Material | Mechanical support for sensors       | Motors connected via wiring         |
+
+---
+
+### 🟢 Subsystem 3 Interactions
+
+| Type     | Subsystem 1                                | Subsystem 2                         |
+|----------|--------------------------------------------|-------------------------------------|
+| Spatial  | Central unit placed inside robot           | Connected to motor drivers          |
+| Data     | Receives and processes sensor data         | Sends movement commands             |
+| Material | Electronic circuit and microcontroller     | Electrical connections to motors    |
