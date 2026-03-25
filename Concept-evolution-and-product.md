@@ -29,3 +29,16 @@
 |            | Mobility and Terrain    | (+)(+)          | Works well on all terrains                                   |
 |            | Portability            | (+)(+)          | Easy to carry and deploy                                     |
 |            | Detection Accuracy     | (+)             | Accurate detection system                                    |
+
+## Task 2: Pugh Chart for Alternative Designs
+
+| Design Objectives                 | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
+|----------------------------------|---------|----------|----------|----------|----------|----------|
+| Safety and Reliability           | 9       | (-)      | (+)      | Datum    | (-)      | (+)(+)   |
+| Surveillance Capacity            | 7       | (-)      | (+)      | Datum    | (+)      | (+)      |
+| Mobility and Terrain Adaptability| 8       | (+)      | (+)(+)   | Datum    | (+)      | (+)(+)   |
+| Portability                      | 8       | (+)      | (-)      | Datum    | (+)      | (+)(+)   |
+| Detection Accuracy               | 7       | (-)      | (+)(+)   | Datum    | (+)      | (+)      |
+| **Score (+)**                    |         | 16       | 46       | 0        | 30       | 64       |
+| **Score (-)**                    |         | 26       | 8        | 0        | 9        | 0        |
+| **Total**                        |         | 10       | 38       | 0        | 21       | 64       |
